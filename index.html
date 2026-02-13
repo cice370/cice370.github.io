@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈冰仪 | Technical Artist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="logo-text">CBY</span>
+            <span class="logo-dot"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-subtitle">TECHNICAL ARTIST & GAME DEVELOPER</div>
+            <h1 class="hero-title">
+                <span class="line">陈冰仪</span>
+                <span class="line highlight">Bingyi Chen</span>
+            </h1>
+            <p class="hero-desc">
+                UE5 工具链开发 | 渲染管线 | 程序化内容生成
+            </p>
+            <div class="hero-tags">
+                <span class="tag">Unreal Engine</span>
+                <span class="tag">Maya</span>
+                <span class="tag">Houdini</span>
+                <span class="tag">HLSL/GLSL</span>
+                <span class="tag">C++</span>
+                <span class="tag">Python</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn btn-primary">
+                    <span>查看作品</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio 作品集 -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <span class="section-tag">WORKS</span>
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-desc">工具开发、渲染技术与学术研究</p>
+        </div>
+
+        <!-- 筛选按钮 -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="tools">TOOLS</button>
+            <button class="filter-btn" data-filter="rendering">RENDERING</button>
+            <button class="filter-btn" data-filter="research">RESEARCH</button>
+        </div>
+
+        <!-- 作品网格 -->
+        <div class="portfolio-grid">
+            <!-- 作品1: UE写实环境插件 -->
+            <div class="portfolio-item" data-category="tools">
+                <div class="item-media">
+                    <div class="video-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span>Demo Video Coming Soon</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>UE5</span>
+                        <span>Plugin</span>
+                        <span>Lighting</span>
+                    </div>
+                    <h3 class="item-title">UE 写实环境插件</h3>
+                    <p class="item-desc">基于 EV100 的统一物理光照体系，支持天气VFX、可逆雨雪材质系统，为虚拟拍摄提供统一环境制作流程</p>
+                    <div class="item-footer">
+                        <span class="item-date">2025.07 - 2025.09</span>
+                        <a href="#" class="item-link">
+                            <span>详情</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 作品2: UE性能检测插件 -->
+            <div class="portfolio-item" data-category="tools">
+                <div class="item-media">
+                    <div class="video-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span>Demo Video Coming Soon</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>UE5</span>
+                        <span>Performance</span>
+                        <span>Pipeline</span>
+                    </div>
+                    <h3 class="item-title">UE 性能检测插件</h3>
+                    <p class="item-desc">资产规范检测、灯光复杂度分析、场景合批优化、多机位性能采样，一站式性能优化工具链</p>
+                    <div class="item-footer">
+                        <span class="item-date">2025.09 - 2025.11</span>
+                        <a href="#" class="item-link">
+                            <span>详情</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 作品3: 资产打包与PAK管理 -->
+            <div class="portfolio-item" data-category="tools">
+                <div class="item-media">
+                    <div class="video-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span>Demo Video Coming Soon</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>UE5</span>
+                        <span>Build System</span>
+                        <span>Runtime</span>
+                    </div>
+                    <h3 class="item-title">资产打包插件与 PAK 管理</h3>
+                    <p class="item-desc">自动化打包流水线 AutoPak，支持 DLC PAK 生成、运行时动态加载与版本管理</p>
+                    <div class="item-footer">
+                        <span class="item-date">2025.11 - 2025.12</span>
+                        <a href="#" class="item-link">
+                            <span>详情</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 作品4: Maya C++插件 -->
+            <div class="portfolio-item" data-category="tools">
+                <div class="item-media">
+                    <div class="video-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span>Demo Video Coming Soon</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>Maya</span>
+                        <span>C++</span>
+                        <span>DirectX</span>
+                    </div>
+                    <h3 class="item-title">Maya C++ 渲染器插件</h3>
+                    <p class="item-desc">实现 UE 与 Maya 的实时画面同步，支持 CPU/GPU 双渲染方案与跨软件纹理通信</p>
+                    <div class="item-footer">
+                        <span class="item-date">2024.06 - 2024.08</span>
+                        <a href="#" class="item-link">
+                            <span>详情</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 作品5: 风格化世界 -->
+            <div class="portfolio-item large" data-category="rendering">
+                <div class="item-media">
+                    <div class="video-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span>Demo Video Coming Soon</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>UE5</span>
+                        <span>Stylized</span>
+                        <span>Houdini</span>
+                        <span>Substance</span>
+                    </div>
+                    <h3 class="item-title">UE 风格化世界「失真之城」</h3>
+                    <p class="item-desc">全流程风格化场景制作：Houdini 程序化建模 + Substance 程序化贴图 + UE 风格化材质与特效</p>
+                    <div class="item-footer">
+                        <span class="item-date">2023.12 - 2024.02</span>
+                        <a href="#" class="item-link">
+                            <span>详情</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 作品6: SIGGRAPH论文 -->
+            <div class="portfolio-item" data-category="research">
+                <div class="item-media">
+                    <div class="video-placeholder research">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                                <polyline points="10 9 9 9 8 9"/>
+                            </svg>
+                        </div>
+                        <span>SIGGRAPH Asia 2023</span>
+                    </div>
+                </div>
+                <div class="item-content">
+                    <div class="item-tags">
+                        <span>Deep Learning</span>
+                        <span>Denoising</span>
+                        <span>Rendering</span>
+                    </div>
+                    <h3 class="item-title">蒙特卡罗去噪研究</h3>
+                    <p class="item-desc">基于辅助特征引导 Transformer 的 MC 去噪方法，SIGGRAPH Asia 2023 Technical Communications 第一作者发表</p>
+                    <div class="item-footer">
+                        <span class="item-date">2022.10 - 2023.03</span>
+                        <a href="Monte_Carlo_Denoising_via_Multi_scale_Auxiliary_Feature_Fusion_Guided_Transformer.pdf" class="item-link" target="_blank">
+                            <span>论文</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience 工作经历 -->
+    <section id="experience" class="experience">
+        <div class="section-header">
+            <span class="section-tag">CAREER</span>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-desc">专业工作经历</p>
+        </div>
+
+        <div class="timeline">
+            <!-- 经历1 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div class="company-info">
+                            <div class="company-logo">
+                                <span>T</span>
+                            </div>
+                            <div>
+                                <h3 class="company-name">腾讯 - 在线视频BU</h3>
+                                <p class="job-title">游戏客户端 - 虚拟拍摄项目</p>
+                            </div>
+                        </div>
+                        <span class="timeline-date">2025.07 - 至今</span>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="job-desc">负责 UE5 编辑器工具链开发与客户端架构优化</p>
+                        <ul class="job-highlights">
+                            <li>主导开发写实环境制作工具链，基于 EV100 建立统一物理光照体系</li>
+                            <li>负责性能检测插件设计与实现，将资产性能规范沉淀为可执行规则</li>
+                            <li>设计资产打包自动化流水线与 PAK 运行时管理系统</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 经历2 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div class="company-info">
+                            <div class="company-logo">
+                                <span>T</span>
+                            </div>
+                            <div>
+                                <h3 class="company-name">腾讯 - 在线视频BU</h3>
+                                <p class="job-title">游戏客户端 - 三渲二项目</p>
+                            </div>
+                        </div>
+                        <span class="timeline-date">2024.04 - 2024.08</span>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="job-desc">负责 UE/DCC 工具链开发，支持动画数据采集与跨软件画面同步</p>
+                        <ul class="job-highlights">
+                            <li>开发 UE 渲染序列数据获取工具，实现角色骨骼、GPU蒙皮顶点等动画数据实时采集</li>
+                            <li>开发 Maya C++ 渲染器插件，实现 UE 与 Maya 实时画面同步</li>
+                            <li>设计 CPU/GPU 双渲染器方案，基于 DirectX 实现跨软件纹理通信</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About 关于我 -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <span class="section-tag">ABOUT</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-desc">教育背景与技能</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-intro">
+                <div class="intro-card">
+                    <h3>技术美术 & 游戏客户端开发者</h3>
+                    <p>电子科技大学（985）计算机技术硕士，专注于游戏引擎工具链开发、实时渲染技术与程序化内容生成。在腾讯从事虚拟拍摄项目开发，有丰富的 UE5 插件开发与跨平台工具链经验。</p>
+                    <p>学术方面，以第一作者在 SIGGRAPH Asia 2023 发表蒙特卡罗去噪相关论文。</p>
+                </div>
+            </div>
+
+            <div class="about-details">
+                <!-- 教育背景 -->
+                <div class="detail-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h4>教育背景</h4>
+                    <div class="education-list">
+                        <div class="education-item">
+                            <span class="degree">硕士 · 计算机技术</span>
+                            <span class="school">电子科技大学（985）</span>
+                            <span class="year">2022 - 2025</span>
+                        </div>
+                        <div class="education-item">
+                            <span class="degree">本科 · 软件工程（数字动漫）</span>
+                            <span class="school">电子科技大学（985）</span>
+                            <span class="year">2018 - 2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 技能栈 -->
+                <div class="detail-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <h4>技能栈</h4>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <span class="category-label">引擎</span>
+                            <div class="skill-tags">
+                                <span>Unreal Engine 5</span>
+                                <span>Unity</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <span class="category-label">编程</span>
+                            <div class="skill-tags">
+                                <span>C/C++</span>
+                                <span>Python</span>
+                                <span>HLSL/GLSL</span>
+                                <span>C#</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <span class="category-label">DCC</span>
+                            <div class="skill-tags">
+                                <span>Maya</span>
+                                <span>Houdini</span>
+                                <span>Substance</span>
+                                <span>Blender</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 荣誉奖项 -->
+                <div class="detail-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"/>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                        </svg>
+                    </div>
+                    <h4>荣誉奖项</h4>
+                    <ul class="awards-list">
+                        <li>
+                            <span class="award-name">SIGGRAPH Asia 2023 Technical Communications</span>
+                            <span class="award-year">2023</span>
+                        </li>
+                        <li>
+                            <span class="award-name">ChinaMM 2023 最佳海报论文</span>
+                            <span class="award-year">2023</span>
+                        </li>
+                        <li>
+                            <span class="award-name">NCDA 全国高校艺术设计大赛 省级一等奖</span>
+                            <span class="award-year">2021</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <span class="section-tag">CONTACT</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-desc">期待与您交流</p>
+        </div>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <a href="mailto:939789835@qq.com" class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <div class="contact-text">
+                        <span class="label">Email</span>
+                        <span class="value">939789835@qq.com</span>
+                    </div>
+                </a>
+
+                <a href="tel:13219058480" class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-text">
+                        <span class="label">Phone</span>
+                        <span class="value">132-1905-8480</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/cice370" class="contact-item" target="_blank">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </div>
+                    <div class="contact-text">
+                        <span class="label">GitHub</span>
+                        <span class="value">github.com/cice370</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="resume-download">
+                <a href="2021考研通用简历模板.pdf" class="btn btn-primary btn-large" download="陈冰仪_简历.pdf">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    <span>下载简历 PDF</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="copyright">© 2025 陈冰仪 | Bingyi Chen. All rights reserved.</p>
+            <p class="built-with">Built with <span class="heart">♥</span> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
